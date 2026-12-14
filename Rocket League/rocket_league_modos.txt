@@ -1,1 +1,19 @@
-[Enumera y describe los modos de juego.]
+Rocket League tiene varios modos de juego:
+
+Partido casual: permite jugar partidos sin afectar al rango.
+
+Partido competitivo: permite competir y subir de rango.
+
+Duelo (1 contra 1): dos jugadores compiten individualmente.
+
+Dobles (2 contra 2): dos equipos de dos jugadores.
+
+Estándar (3 contra 3): dos equipos de tres jugadores.
+
+Rumble: incorpora habilidades especiales durante los partidos.
+
+Hoops: una modalidad de baloncesto.
+
+Snow Day: se juega con un disco en lugar de una pelota.
+
+Torneos: competiciones organizadas entre diferentes equipos.

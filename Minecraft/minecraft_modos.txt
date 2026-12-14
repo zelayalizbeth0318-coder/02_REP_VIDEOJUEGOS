@@ -1,1 +1,9 @@
-[Enumera y describe los modos de juego.]
+1. Supervivencia: Los jugadores deben conseguir recursos, fabricar herramientas, construir refugios y sobrevivir a los enemigos.
+
+2. Creativo: Permite construir libremente utilizando todos los bloques y recursos disponibles, sin preocuparse por la supervivencia.
+
+3. Aventura: Está pensado para explorar mapas creados por otros jugadores y cumplir diferentes desafíos.
+
+4. Espectador: Permite observar el mundo y desplazarse por él sin interactuar directamente con los bloques.
+
+5. Extremo: Es similar al modo supervivencia, pero tiene una dificultad muy elevada y solo una vida.
